@@ -1,1 +1,1 @@
-uriririri3i galaxy.click
+(https://galaxy.click/play/2/)
